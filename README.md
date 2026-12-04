@@ -244,3 +244,9 @@ La primera ejecución puede tardar más debido a la preparación de los recursos
 Desarrollado por Miguel Posada, Luis Enrique Vergara y Maria Isabel Correa.
 
 **Tecnologías:** Java 17, Spring Boot 3, Vaadin 24 y Maven.
+
+## 14 🎥 Video de presentación
+
+En el siguiente enlace se encuentra el video de presentación y demostración del proyecto Conversor de Temperatura:
+
+[Ver video de presentación en YouTube](https://youtu.be/Lt7sml9q2CI)
